@@ -1,0 +1,9 @@
+DayAir language/theme improvement patch (2026-10-26)
+
+IMPORTANT: Preserve your existing .env, data/dayair.db, and data/backups.
+Unzip this project to a NEW folder, then copy your existing .env and data directory into it.
+Run npm install and npm run build / npm run dev.
+
+Changes: settings location/reminder translations, entry modal translations, navigation footer, weather status and calendar AI label; apply saved theme on dashboard startup; dark overlay/forms color consistency.
+
+Limitations: Not all Korean copy throughout Home/AI/Calendar has been translated. Oracle runtime and browser UI could not be fully tested in this environment. Existing databases are not included to prevent overwriting real data.
